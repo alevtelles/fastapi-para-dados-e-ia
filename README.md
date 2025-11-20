@@ -251,7 +251,7 @@ Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalh
 
 - Blog: [alexsander.app.br](https://www.alexsander.app.br)
 - LinkedIn: [linkedin.com/in/alexsander-valente](https://www.linkedin.com/in/alexsander-valente)
-- GitHub: [@alexsandervalente](https://github.com/alexsandervalente)
+- GitHub: [@alevtelles](https://github.com/alevtelles)
 
 ## 📚 Recursos Adicionais
 
