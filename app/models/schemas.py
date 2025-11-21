@@ -15,14 +15,14 @@ class ModelProvider(str, Enum):
 
 class ChatMessage(BaseModel):
     """Modelo para uma mensagem no chat"""
-    role: str = Field(..., description="Papel da mensagem: system, user ou assistant")
-    content: str = Field(..., description="Conteúdo da mensagem")
+    role: str = Field("user", description="Papel da mensagem: system, user ou assistant")
+    content: str = Field("Me diga em poucas palavras o que seria inteligência artificial", description="Conteúdo da mensagem")
 
 
 class ChatRequest(BaseModel):
     """Modelo para requisição de chat completion"""
     messages: list[ChatMessage] = Field(..., description="Lista de mensagens do chat")
-    model: Optional[str] = Field(None, description="Modelo específico a ser usado")
+    model: Optional[str] = Field("gpt-4o-mini", description="Modelo específico a ser usado")
     temperature: float = Field(0.7, ge=0, le=2, description="Criatividade das respostas")
     max_tokens: int = Field(1000, ge=1, le=4000, description="Máximo de tokens na resposta")
 
